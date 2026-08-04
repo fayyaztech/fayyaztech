@@ -1,49 +1,70 @@
-# Hi there, I'm Faiyaz Shaikh 👋
+# Hi there 👋 I'm Faiyaz Shaikh
 
-🚀 Founder & Software Engineer at **Sublime Technologies**
+### 🚀 Founder of Sublime Technologies | Software Engineer | AI & Systems Developer
 
-I build scalable software solutions that solve real-world business problems. My work spans ERP systems, desktop applications, mobile apps, backend APIs, AI-powered automation, and cloud infrastructure.
+I build software that solves real-world business problems. My work focuses on developing scalable platforms, enterprise applications, AI-powered systems, and automation tools used by educational institutions, businesses, and organizations.
 
-## 💼 What I Do
+## 💼 What I'm Building
 
-* 🏢 Design and develop business ERP solutions
-* 🤖 Build AI-powered applications and intelligent automation
-* 📱 Develop cross-platform mobile applications with Flutter
-* 🖥️ Create desktop applications using Electron & Node.js
-* 🌐 Build high-performance backend APIs with Express.js, Laravel, and CodeIgniter
-* 🗄️ Design scalable databases using PostgreSQL and MySQL
-* ☁️ Deploy and manage Linux servers, VPS infrastructure, and DevOps workflows
+* 🎓 School & College ERP Systems
+* 🤖 AI Agents & Intelligent Automation
+* 📊 AI-powered Social Media Monitoring Platforms
+* 🧠 RAG (Retrieval-Augmented Generation) Knowledge Systems
+* 🏢 Enterprise Resource Planning (ERP) Solutions
+* 💼 Job & Recruitment Portals
+* 📱 Cross-platform Mobile Applications
+* 🖥️ Desktop Applications with Electron
+* 🌐 High-performance Backend APIs & Microservices
+* 🗄️ Database Monitoring & Administration Tools
 
 ## 🛠 Tech Stack
 
 **Languages**
-PHP • JavaScript • TypeScript • Python • SQL • Dart
+PHP • JavaScript • TypeScript • Python • Dart • SQL
 
 **Backend**
-Express.js • Laravel • CodeIgniter 3/4 • REST APIs
+Express.js • Laravel • CodeIgniter • Flask • REST APIs
 
 **Frontend & Desktop**
 Flutter • Electron • HTML • CSS • JavaScript
 
-**Database**
-PostgreSQL • MySQL • SQLite • Prisma
+**Databases**
+PostgreSQL • MySQL • MariaDB • SQLite
 
-**AI & Automation**
-LLMs • AI Agents • Local AI Deployment • Prompt Engineering • OCR • Automation Systems
+**AI**
+LLMs • AI Agents • RAG Pipelines • Vector Databases • Prompt Engineering • OCR • Local AI Deployment
 
-**DevOps**
-Linux • Nginx • Docker • Git • GitHub • VPS Management • CI/CD
+**Infrastructure**
+Linux • Nginx • Docker • Git • VPS • CI/CD • Server Automation
 
-## 🌱 Currently Working On
+## 🚀 Featured Projects
 
-* AI-powered business automation
-* ERP platforms for educational institutions and enterprises
-* Local LLM deployment and AI agents
-* High-performance desktop software
-* Scalable backend architectures
+* 🩺 MySQL & MariaDB Health Monitor
+* 🎓 Educational ERP Platforms
+* 📊 AI-based Social Media Monitoring Systems
+* 🤖 AI Agent Frameworks
+* 📚 RAG-based Knowledge Assistants
+* ⚙️ Enterprise Automation Tools
 
-## 📫 Let's Connect
+## 🌱 Current Focus
 
-I'm always interested in collaborating on innovative software, AI, automation, and open-source projects.
+* Enterprise AI Applications
+* Multi-Agent AI Systems
+* Large-scale ERP Development
+* Retrieval-Augmented Generation (RAG)
+* Local LLM Deployment
+* High-performance Backend Architecture
+* Open Source Infrastructure Tools
 
-> *"Build solutions that make complex work simple."*
+## 🤝 Open to Collaborate On
+
+* AI & LLM Projects
+* Enterprise Software
+* ERP Solutions
+* Automation Platforms
+* Developer Tools
+* Open Source Projects
+
+---
+
+> *Building software that transforms complex workflows into simple, scalable solutions.*
